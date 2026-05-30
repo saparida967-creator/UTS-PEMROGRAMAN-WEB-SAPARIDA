@@ -1,13 +1,7 @@
 /* ================================
    style.css — Portfolio Pribadi
-   UTS Pemrograman Web
-
-   TIPS KUSTOMISASI:
-   Ganti warna aksen kamu di sini ↓
-   Warna cream pastel : #f5e6d3  #e8d5c4
-   Warna aksen coklat : #8b7355  #a0896c
-   Warna hijau sage  : #9ca88b  #b5c4a1
-   Warna pink lembut : #e8b4b8  #f0c4c7
+   Warna: cream pastel
+   Nama Saparida: HITAM
    ================================ */
 
 * {
@@ -17,12 +11,11 @@
 }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   background-color: #fef9f0;
   color: #4a3728;
-  line-height: 1.7;
+  line-height: 1.6;
 }
-
 
 /* ================================
    HERO
@@ -32,6 +25,7 @@ body {
   color: #4a3728;
   padding: 52px 24px;
   text-align: center;
+  border-bottom: 1px solid #e2d5c4;
 }
 
 .hero-inner {
@@ -40,12 +34,13 @@ body {
 }
 
 .foto-hero {
-  width: 120px;
-  height: 120px;
+  width: 140px;
+  height: 140px;
   border-radius: 50%;
   border: 4px solid rgba(255,255,255,0.8);
   object-fit: cover;
   margin-bottom: 20px;
+  box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.1);
 }
 
 .hero h1 {
@@ -53,19 +48,42 @@ body {
   margin-bottom: 10px;
 }
 
-/* Nama kamu akan punya garis bawah coklat */
-.nama-highlight {
-  text-decoration: underline;
-  text-decoration-color: #c4a882;
-  text-underline-offset: 4px;
+.hero h1 span {
+  color: #000000;  /* NAMA SAPARIDA HITAM */
+  font-weight: 700;
 }
 
 .tagline {
   font-size: 16px;
-  opacity: 0.85;
-  margin-bottom: 24px;
-  font-style: italic;
+  background: rgba(139, 115, 85, 0.15);
+  display: inline-block;
+  padding: 0.3rem 1.2rem;
+  border-radius: 40px;
+  margin: 0.75rem 0 1.25rem;
   color: #6b5340;
+  font-style: italic;
+}
+
+.kontak-cepat {
+  display: flex;
+  justify-content: center;
+  gap: 1.8rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.8rem;
+}
+
+.kontak-cepat span, .kontak-cepat a {
+  font-size: 0.9rem;
+  background: rgba(255,255,255,0.7);
+  padding: 0.3rem 1rem;
+  border-radius: 40px;
+  text-decoration: none;
+  color: #4a3728;
+  font-weight: 500;
+}
+
+.kontak-cepat a:hover {
+  color: #8b7355;
 }
 
 .hero-nav {
@@ -82,73 +100,75 @@ body {
   border: 1px solid rgba(139, 115, 85, 0.3);
   border-radius: 999px;
   font-size: 14px;
-  transition: background 0.2s;
+  transition: all 0.2s;
+  font-weight: 500;
 }
 
 .hero-nav a:hover {
   background: rgba(139, 115, 85, 0.15);
+  border-color: #a0896c;
 }
-
 
 /* ================================
    KONTEN UTAMA
    ================================ */
 .konten {
-  max-width: 700px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 32px 20px 48px;
 }
-
 
 /* ================================
    KARTU (tiap section)
    ================================ */
 .kartu {
   background: #fffef8;
-  border-radius: 16px;
+  border-radius: 24px;
   padding: 28px;
-  margin-bottom: 24px;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  margin-bottom: 32px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f0e4d4;
+  transition: box-shadow 0.2s;
+}
+
+.kartu:hover {
+  box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.1);
 }
 
 .kartu h2 {
-  font-size: 20px;
+  font-size: 1.6rem;
   color: #8b7355;
-  margin-bottom: 6px;
+  margin-bottom: 1.2rem;
   padding-bottom: 10px;
-  border-bottom: 2px solid #f0e4d4;
+  border-bottom: 3px solid #e8d5c4;
+  display: inline-block;
 }
 
-/* Teks kecil di bawah judul section */
 .sub {
   font-size: 14px;
   color: #a68a6e;
-  margin-bottom: 14px;
+  margin-bottom: 1.5rem;
 }
 
 .kartu p {
   margin-bottom: 12px;
 }
 
-.kartu ul {
-  padding-left: 22px;
-  margin-bottom: 12px;
-}
-
-.kartu ul li {
-  margin-bottom: 6px;
-}
-
 .kartu a {
   color: #8b7355;
   font-weight: bold;
+  text-decoration: none;
+}
+
+.kartu a:hover {
+  text-decoration: underline;
 }
 
 blockquote {
   background: #fdf7f0;
   border-left: 4px solid #c4a882;
   padding: 14px 18px;
-  border-radius: 0 10px 10px 0;
+  border-radius: 0 16px 16px 0;
   margin: 14px 0;
   font-style: italic;
   color: #5c4431;
@@ -162,30 +182,90 @@ blockquote cite {
   font-style: normal;
 }
 
+/* ================================
+   SKILLS SECTION
+   ================================ */
+.skills-section {
+  margin-bottom: 2rem;
+}
+
+.skills-section h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #6b5340;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.skill-card {
+  background: #fdf7f0;
+  border-radius: 20px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  font-weight: 500;
+  border-left: 4px solid #c4a882;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.skill-card .skill-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.skill-card p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-bottom: 0;
+}
+
+.skill-card p strong {
+  color: #8b7355;
+}
 
 /* ================================
    TABEL
    ================================ */
+.table-scroll {
+  overflow-x: auto;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
   margin-top: 12px;
   font-size: 14px;
+  background: #fefef9;
+  border-radius: 16px;
+  overflow: hidden;
 }
 
 th {
   background-color: #e8d5c4;
   color: #4a3728;
-  padding: 10px 14px;
+  padding: 12px 14px;
   text-align: left;
+  font-weight: 700;
 }
 
 td {
-  padding: 10px 14px;
+  padding: 12px 14px;
   border-bottom: 1px solid #f0e4d4;
 }
 
-/* Baris genap — beda warna sedikit */
 tbody tr:nth-child(even) td {
   background-color: #fdf7f0;
 }
@@ -194,30 +274,85 @@ tbody tr:hover td {
   background-color: #f5ede3;
 }
 
+/* ================================
+   PORTOFOLIO PROJECT
+   ================================ */
+.galeri-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.8rem;
+  margin-top: 1rem;
+}
+
+.galeri-card {
+  background: #ffffff;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.05);
+  transition: all 0.2s;
+  border: 1px solid #f0e4d4;
+}
+
+.galeri-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.1);
+}
+
+.galeri-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.galeri-caption {
+  padding: 1rem 1.2rem 1.4rem;
+}
+
+.galeri-caption h3 {
+  font-size: 1.1rem;
+  color: #8b7355;
+  margin-bottom: 0.5rem;
+}
+
+.galeri-caption p {
+  font-size: 0.85rem;
+  color: #a68a6e;
+  margin-bottom: 0.5rem;
+}
+
+.tag-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.tag {
+  display: inline-block;
+  background: #f5ede3;
+  color: #8b7355;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
 
 /* ================================
-   IFRAME
+   MAP
    ================================ */
-iframe {
-  display: block;
-  border-radius: 12px;
-  margin-top: 8px;
+.map-wrapper {
+  border-radius: 16px;
+  overflow: hidden;
+  margin-top: 12px;
   box-shadow: 0 4px 16px rgba(0,0,0,0.08);
 }
 
-.map-wrapper {
-  border-radius: 14px;
-  overflow: hidden;
-  margin-top: 12px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.10);
-}
-
-/* Reset iframe style khusus di dalam map-wrapper */
 .map-wrapper iframe {
   display: block;
-  border-radius: 0;
-  margin: 0;
-  box-shadow: none;
+  width: 100%;
+  height: 320px;
+  border: 0;
 }
 
 .lokasi-nama {
@@ -225,8 +360,11 @@ iframe {
   font-weight: bold;
   color: #8b7355;
   font-size: 15px;
+  background: #f5ede3;
+  display: inline-block;
+  padding: 0.2rem 1rem;
+  border-radius: 50px;
 }
-
 
 /* ================================
    FORM
@@ -249,11 +387,11 @@ form input[type="email"],
 form select,
 form textarea {
   width: 100%;
-  padding: 9px 13px;
+  padding: 12px 14px;
   border: 1px solid #e8d5c4;
-  border-radius: 8px;
+  border-radius: 16px;
   font-size: 14px;
-  font-family: Arial, sans-serif;
+  font-family: inherit;
   background: #fefef9;
   transition: border-color 0.2s;
 }
@@ -263,9 +401,9 @@ form select:focus,
 form textarea:focus {
   outline: none;
   border-color: #c4a882;
+  box-shadow: 0 0 0 3px rgba(196, 168, 130, 0.2);
 }
 
-/* Label untuk radio & checkbox group */
 .label-group {
   font-weight: bold;
   font-size: 14px;
@@ -306,10 +444,11 @@ form input[type="submit"] {
   color: #4a3728;
   padding: 10px 22px;
   border: none;
-  border-radius: 8px;
+  border-radius: 40px;
   font-size: 14px;
   cursor: pointer;
   transition: opacity 0.2s;
+  font-weight: 600;
 }
 
 form input[type="reset"] {
@@ -317,60 +456,40 @@ form input[type="reset"] {
   color: #8b7355;
   padding: 10px 22px;
   border: none;
-  border-radius: 8px;
+  border-radius: 40px;
   font-size: 14px;
   cursor: pointer;
   transition: opacity 0.2s;
+  font-weight: 600;
 }
 
 form input[type="submit"]:hover,
 form input[type="reset"]:hover {
-  opacity: 0.80;
+  opacity: 0.8;
 }
-
 
 /* ================================
-   FOOTER
+   POPUP
    ================================ */
-.footer {
-  text-align: center;
-  padding: 24px;
-  color: #b8a48c;
-  font-size: 13px;
-  line-height: 2;
-}
-
-.footer a {
-  color: #a0896c;
-  text-decoration: none;
-}
-
-
-/* ================================
-   POPUP NOTIFIKASI
-   ================================ */
-
-/* Layer gelap di belakang popup */
 .popup-overlay {
-  display: none;                  /* tersembunyi secara default */
-  position: fixed;                /* menempel di layar, tidak ikut scroll */
+  display: none;
+  position: fixed;
   top: 0; left: 0;
   width: 100%; height: 100%;
-  background: rgba(0, 0, 0, 0.3);
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
   z-index: 999;
   justify-content: center;
   align-items: center;
 }
 
-/* Saat class "aktif" ditambahkan JS, popup muncul */
 .popup-overlay.aktif {
   display: flex;
 }
 
-/* Kotak popup-nya sendiri */
 .popup-box {
   background: #fffef8;
-  border-radius: 20px;
+  border-radius: 32px;
   padding: 40px 36px;
   text-align: center;
   max-width: 340px;
@@ -379,7 +498,6 @@ form input[type="reset"]:hover {
   animation: munculPopup 0.3s ease;
 }
 
-/* Animasi muncul dari bawah */
 @keyframes munculPopup {
   from { transform: translateY(30px); opacity: 0; }
   to   { transform: translateY(0);    opacity: 1; }
@@ -407,68 +525,48 @@ form input[type="reset"]:hover {
   color: #4a3728;
   border: none;
   padding: 11px 32px;
-  border-radius: 8px;
+  border-radius: 40px;
   font-size: 15px;
   cursor: pointer;
   transition: opacity 0.2s;
+  font-weight: 600;
 }
 
 .popup-box button:hover {
-  opacity: 0.82;
+  opacity: 0.8;
 }
-
 
 /* ================================
-   GALERI FOTO
+   FOOTER
    ================================ */
-.galeri-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-  margin-top: 16px;
-}
-
-.galeri-card {
-  border-radius: 14px;
-  overflow: hidden;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
-  transition: transform 0.2s, box-shadow 0.2s;
-  background: #fffef8;
-}
-
-.galeri-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 14px 28px rgba(0,0,0,0.12);
-}
-
-.galeri-card img {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  display: block;
-}
-
-.galeri-caption {
-  padding: 12px 14px;
-}
-
-.galeri-caption h3 {
-  font-size: 14px;
-  color: #8b7355;
-  margin-bottom: 4px;
-}
-
-.galeri-caption p {
-  font-size: 13px;
+.footer {
+  text-align: center;
+  padding: 24px;
   color: #b8a48c;
-  margin: 0;
+  font-size: 13px;
+  line-height: 2;
+  border-top: 1px solid #f0e4d4;
+  background: #fef9f0;
 }
 
+.footer a {
+  color: #a0896c;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
 
 /* ================================
-   MOBILE — layar <= 600px
+   RESPONSIVE
    ================================ */
-.table-scroll { overflow-x: auto; }
+@media (max-width: 800px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+}
 
 @media (max-width: 600px) {
   .hero { padding: 36px 16px; }
@@ -476,129 +574,29 @@ form input[type="reset"]:hover {
   .tagline { font-size: 14px; }
   .hero-nav a { padding: 6px 13px; font-size: 13px; }
 
+  .konten { padding: 20px 16px 40px; }
   .kartu { padding: 20px 16px; }
 
-  .galeri-grid { grid-template-columns: 1fr; }
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
 
-  .tombol-area { flex-direction: column; }
-  .tombol-area input { width: 100%; text-align: center; }
+  .galeri-grid {
+    grid-template-columns: 1fr;
+  }
 
-  .input-group { gap: 12px; }
-}
+  .tombol-area {
+    flex-direction: column;
+  }
+  
+  .tombol-area input {
+    width: 100%;
+    text-align: center;
+  }
 
-
-/* ================================
-   CV-SPECIFIC CLASSES
-   (tambahan untuk cv.html —
-   tidak mengganggu portfolio)
-   ================================ */
-
-/* Baris kontak cepat di header CV */
-.kontak-cepat {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 16px;
-  font-size: 13px;
-  opacity: 0.85;
-  margin-bottom: 18px;
-}
-
-.kontak-cepat a {
-  color: #a0896c;
-  font-weight: bold;
-}
-
-/* Skill card (dipakai di keahlian CV) */
-.skill-card {
-  background: rgba(255,255,255,0.08);
-  border: 1px solid rgba(139, 115, 85, 0.15);
-  border-radius: 12px;
-  padding: 14px 10px;
-  text-align: center;
-}
-
-/* Kalau skill-card di dalam .kartu (bukan hero) */
-.kartu .skill-card {
-  background: #fdf7f0;
-  border: 1px solid #f0e4d4;
-}
-
-.skill-ikon {
-  display: block;
-  font-size: 24px;
-  margin-bottom: 6px;
-}
-
-.skill-card p {
-  font-size: 13px;
-  font-weight: bold;
-  color: #8b7355;
-  margin: 0;
-}
-
-/* Tag teknologi di project card */
-.tag-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
-  margin-top: 6px;
-}
-
-.tag {
-  display: inline-block;
-  background: #f5ede3;
-  color: #8b7355;
-  font-size: 11px;
-  font-weight: bold;
-  padding: 2px 8px;
-  border-radius: 999px;
-}
-
-/* Timeline pengalaman/organisasi */
-.list-pengalaman {
-  list-style: none;
-  padding: 0;
-  margin-top: 8px;
-}
-
-.list-pengalaman li {
-  padding: 12px 0 12px 20px;
-  border-left: 3px solid #f0e4d4;
-  margin-bottom: 14px;
-  position: relative;
-}
-
-.list-pengalaman li::before {
-  content: '';
-  position: absolute;
-  left: -7px;
-  top: 16px;
-  width: 12px;
-  height: 12px;
-  background: #c4a882;
-  border-radius: 50%;
-  border: 2px solid #fffef8;
-}
-
-.list-pengalaman li strong { color: #8b7355; }
-
-.list-pengalaman li p {
-  font-size: 13px;
-  color: #a68a6e;
-  margin-top: 4px;
-  margin-bottom: 0;
-}
-
-/* Badge tahun di pengalaman */
-.tahun-badge {
-  display: inline-block;
-  background: #f5ede3;
-  color: #8b7355;
-  font-size: 11px;
-  font-weight: bold;
-  padding: 2px 8px;
-  border-radius: 999px;
-  margin-left: 6px;
-  vertical-align: middle;
+  .input-group {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
 }
